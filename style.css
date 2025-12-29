@@ -1,0 +1,322 @@
+/* CSS Custom Properties for Easy Adjustment */
+:root {
+    --bg-color: #f0e6ff; /* Pastel light violet background */
+    --text-color: #333; /* Dark text for light mode */
+    --accent-color: #ae2c83; /* Dark violet for headings (changed from pink) */
+    --header-bg: #e6d4ff; /* Slightly darker violet for header */
+    --button-bg: #ffb3ba; /* Pink buttons */
+    --button-hover: #ff9aa2; /* Darker pink on hover */
+}
+
+/* Dark Mode Variables */
+.dark {
+    --bg-color: #151517; /* Dark violet background */
+    --text-color: #fff; /* Light text for dark mode */
+    --accent-color: #f6edf6; /* Dark violet for headings (consistent) */
+    --header-bg: #1a0d3a; /* Darker header */
+    --button-bg: #ff6b9d; /* Darker pink buttons */
+    --button-hover: #ff4d7a; /* Even darker on hover */
+}
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    background-color: var(--header-bg);
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    padding: 0.5rem;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--accent-color);
+}
+
+#mode-toggle {
+    background-color: var(--button-bg);
+    color: var(--text-color);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#mode-toggle:hover {
+    background-color: var(--button-hover);
+}
+
+section {
+    padding: 4rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    scroll-margin-top: 80px; /* Adjust for fixed header */
+}
+
+h1, h2, h3 {
+    color: var(--accent-color);
+}
+
+/* Home Section Styles */
+
+#home {
+    text-align: center; /* Options: left, right, justify (for even edges) */
+}
+#home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left; /* Align text to left */
+}
+
+.home-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.home-text {
+    text-align: center;
+    max-width: 600px;
+}
+
+#about p {
+    font-size: 29px; /* Increase for bigger text; decrease for smaller (e.g., 16px) */
+}
+
+/* Remove bullets from lists in the Skills section */
+#skills ul {
+    list-style: none; /* Hides the default dots/bullets */
+    padding-left: 0; /* Removes default left padding that bullets add */
+}
+
+/* Add a white container (background) around each skills list */
+#skills ul {
+    background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white for light mode; adjust opacity (0.9) as needed */
+    border-radius: 10px; /* Rounds the corners for a modern look */
+    padding: 1rem; /* Adds space inside the container */
+    margin: 1rem 0; /* Adds space between containers */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Adds a subtle shadow for depth */
+}
+
+/* Dark mode adjustment for the containers (to avoid pure white on dark backgrounds) */
+.dark #skills ul {
+    background-color: rgba(255, 255, 255, 0.1); /* More transparent in dark mode for better contrast */
+}
+
+/* Remove bullets from lists in the Skills section */
+#skills ul {
+    list-style: none; /* Hides the default dots/bullets */
+    padding-left: 0; /* Removes default left padding that bullets add */
+}
+
+/* Add a white container (background) around each skills list */
+#skills ul {
+    background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white for light mode; adjust opacity (0.9) as needed */
+    border-radius: 10px; /* Rounds the corners for a modern look */
+    padding: 1rem; /* Adds space inside the container */
+    margin: 1rem 0; /* Adds space between containers */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Adds a subtle shadow for depth */
+}
+
+/* Dark mode adjustment for the containers (to avoid pure white on dark backgrounds) */
+.dark #skills ul {
+    background-color: rgba(255, 255, 255, 0.1); /* More transparent in dark mode for better contrast */
+}
+/* Center the text in the Skills section */
+#skills {
+    text-align: center; /* Centers all text, headings, and inline elements */
+}
+
+#skills h2, #skills h3 {
+    font-size: 20px; /* Larger for headings */
+}
+#skills li {
+    font-size: 18px; /* Smaller for list items */
+}
+.profile-photo {
+    width: 400px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 1rem 0;
+}
+
+/* Project Section Styles */
+.project {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.project-images {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project-thumbnail {
+    width: 300px; /* Increased size to show whole pic */
+    height: 225px; /* Adjusted proportionally */
+    object-fit: contain; /* Changed to contain to show whole image */
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.project-details {
+    background-color: rgba(255, 255, 255, 0.1); /* Semi-transparent container for text */
+    padding: 1rem;
+    border-radius: 10px;
+    max-width: 600px;
+    text-align: left;
+}
+
+/* Center alignment and increase size for the Contact section */
+#contact {
+    text-align: center; /* Centers all text and inline elements (headings, paragraphs, form) */
+    font-size: 20px; /* Increases base text size for the section (affects paragraphs and form text) */
+}
+
+#contact h2 {
+    font-size: 30px; /* Makes the "Contact" heading bigger (increase further if needed, e.g., 32px) */
+    margin-bottom: 2rem; /* Adds space below the heading for better layout */
+}
+
+#contact p {
+    font-size: 20px; /* Makes the email and social media paragraphs bigger */
+    line-height: 1.6; /* Improves readability with more space between lines */
+}
+
+#contact-form {
+    max-width: 600px; /* Slightly increases form width for a bigger feel (original was 400px) */
+    margin: 0 auto; /* Ensures the form itself is centered horizontally */
+}
+
+#contact-form input,
+#contact-form textarea {
+    font-size: 19px; /* Makes input text and textarea text bigger inside the form */
+    padding: 0.75rem; /* Increases padding for larger input boxes */
+}
+
+#contact-form button {
+    font-size: 18px; /* Makes the button text bigger */
+    padding: 0.75rem 1.5rem; /* Increases button size for a bolder look */
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 400px;
+}
+
+@media (max-width: 768px) {
+    #contact {
+        padding: 1.5rem; /* Smaller padding on tablets/mobiles */
+        max-width: 90%; /* Allows more width on small screens */
+    }
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 0.5rem;
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+#contact-form button {
+    background-color: var(--button-bg);
+    color: var(--text-color);
+    border: none;
+    padding: 0.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#contact-form button:hover {
+    background-color: var(--button-hover);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) { /* Tablet and Mobile */
+    nav {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .project {
+        text-align: center;
+    }
+    .profile-photo {
+        width: 300px;
+        height: 300px;
+    }
+    .project-thumbnail {
+        width: 200px;
+        height: 150px;
+    }
+    .home-content {
+        flex-direction: column;
+    }
+    .project-images {
+        flex-direction: column;
+        align-items: center;
+    
+}
+
+@media (max-width: 480px) { /* Mobile */
+    section {
+        padding: 2rem 1rem;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+    h2 {
+        font-size: 1.25rem;
+    }
+    .project-thumbnail {
+        width: 150px;
+        height: 112.5px;
+    }
